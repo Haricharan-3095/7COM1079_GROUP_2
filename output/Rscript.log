@@ -1,0 +1,58 @@
+
+> # 03_analysis.R
+> # RQ: Is there a correlation between Tesla's daily trading volume
+> #     and its daily percentage price range?
+> # H0: no correla .... [TRUNCATED] 
+
+> tesla <- read_csv("data/tesla_clean.csv", show_col_types = FALSE)
+indexing tesla_clean.csv [===========] 523.72MB/s, eta:  0s                                                           
+> # ---- 1. Descriptive statistics ----
+> print(summary(select(tesla, Volume_M, Pct_Range)))
+    Volume_M        Pct_Range     
+ Min.   : 41.86   Min.   : 1.488  
+ 1st Qu.: 93.52   1st Qu.: 3.366  
+ Median :122.00   Median : 4.276  
+ Mean   :127.48   Mean   : 4.657  
+ 3rd Qu.:159.97   3rd Qu.: 5.474  
+ Max.   :306.59   Max.   :12.214  
+
+> # ---- 2. Normality check (Shapiro-Wilk) ----
+> # p < 0.05 means the variable is not normally distributed
+> print(shapiro.test(tesla$Volume_M))
+
+	Shapiro-Wilk normality test
+
+data:  tesla$Volume_M
+W = 0.97524, p-value = 0.00023
+
+
+> print(shapiro.test(tesla$Pct_Range))
+
+	Shapiro-Wilk normality test
+
+data:  tesla$Pct_Range
+W = 0.91195, p-value = 5.383e-11
+
+
+> # ---- 3. Correlation test ----
+> # Both variables are non-normal, so Spearman's rank correlation is used
+> result <- cor.test(tesla$Volume_M, tesla .... [TRUNCATED] 
+
+> print(result)
+
+	Spearman's rank correlation rho
+
+data:  tesla$Volume_M and tesla$Pct_Range
+S = 1619008, p-value = 2.508e-10
+alternative hypothesis: true rho is not equal to 0
+sample estimates:
+      rho 
+0.3856923 
+
+
+> # ---- 4. Decision ----
+> if (result$p.value < 0.05) {
++   cat("p < 0.05: reject H0 - there is a significant correlation\n")
++ } else {
++   cat("p > ..." ... [TRUNCATED] 
+p < 0.05: reject H0 - there is a significant correlation
