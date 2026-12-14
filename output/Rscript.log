@@ -1,11 +1,10 @@
 
 > # 03_analysis.R
-> # RQ: Is there a correlation between Tesla's daily trading volume
-> #     and its daily percentage price range?
-> # H0: no correla .... [TRUNCATED] 
+> # RQ: Is there a correlation between Tesla's daily percentage price range
+> #     (dependent variable) and its daily trading volum .... [TRUNCATED] 
 
 > tesla <- read_csv("data/tesla_clean.csv", show_col_types = FALSE)
-indexing tesla_clean.csv [======================================] 1.33GB/s, eta:  0s                                                                                    
+indexing tesla_clean.csv [===================================] 274.02MB/s, eta:  0s                                                                                   
 > # ---- 1. Descriptive statistics ----
 > print(summary(select(tesla, Volume_M, Pct_Range)))
     Volume_M        Pct_Range     
@@ -36,13 +35,13 @@ W = 0.91195, p-value = 5.383e-11
 
 > # ---- 3. Correlation test ----
 > # Both variables are non-normal, so Spearman's rank correlation is used
-> result <- cor.test(tesla$Volume_M, tesla .... [TRUNCATED] 
+> result <- cor.test(tesla$Pct_Range, tesl .... [TRUNCATED] 
 
 > print(result)
 
 	Spearman's rank correlation rho
 
-data:  tesla$Volume_M and tesla$Pct_Range
+data:  tesla$Pct_Range and tesla$Volume_M
 S = 1619008, p-value = 2.508e-10
 alternative hypothesis: true rho is not equal to 0
 sample estimates:
@@ -64,7 +63,7 @@ p < 0.05: reject H0 - there is a significant correlation
 
 	Pearson's product-moment correlation
 
-data:  tesla$Volume_M and tesla$Pct_Range
+data:  tesla$Pct_Range and tesla$Volume_M
 t = 8.6882, df = 249, p-value = 4.986e-16
 alternative hypothesis: true correlation is not equal to 0
 95 percent confidence interval:
