@@ -3,8 +3,8 @@
 The dataset contains daily Tesla (TSLA) stock data for 251 trading days, from 29 August 2022 to 28 August 2023. Variables are Date, Open, High, Low, Close, Adjusted Close, Volume, Cumulative Open and Price Change. During cleaning, a misaligned header caused by an unnamed index column was corrected, and redundant columns were removed. No duplicates or further missing values were found. Two variables were derived: Volume (millions of shares) and daily percentage price range.
 1.3. Research question (50 words)
 
-Is there a correlation between Tesla’s daily trading volume and its daily percentage price range between August 2022 and August 2023?
-Daily trading volume is measured in millions of shares; daily percentage price range is calculated as (High − Low) ÷ Open × 100.
+Is there a correlation between Tesla's daily percentage price range and its daily trading volume between August 2022 and August 2023?
+The dependent variable is daily percentage price range, calculated as (High - Low) / Open x 100. The independent variable is daily trading volume, in millions of shares.
 1.4.  Null hypothesis and alternative hypothesis (H0/H1) (100 words)
 
 H0 (null hypothesis): There is no correlation between Tesla’s daily percentage price range and its daily trading volume (ρ = 0).
