@@ -1,3 +1,5 @@
+932ea63 | Praneethreddy Vudem | 2026-12-14 | Add Praneethreddy Vudem to team table
+0159aca | Praneethreddy Vudem | 2026-12-14 | Final git log for Appendix B
 f0138fa | Praneethreddy Vudem | 2026-12-14 | Write group evaluation section
 adfdb25 | Praneethreddy Vudem | 2026-12-14 | Update git log for Appendix B
 6187bc8 | Praneethreddy Vudem | 2026-12-14 | Update git log for Appendix B
