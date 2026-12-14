@@ -5,7 +5,7 @@
 > # H0: no correla .... [TRUNCATED] 
 
 > tesla <- read_csv("data/tesla_clean.csv", show_col_types = FALSE)
-indexing tesla_clean.csv [===========] 523.72MB/s, eta:  0s                                                           
+indexing tesla_clean.csv [======================================] 1.33GB/s, eta:  0s                                                                                    
 > # ---- 1. Descriptive statistics ----
 > print(summary(select(tesla, Volume_M, Pct_Range)))
     Volume_M        Pct_Range     
@@ -56,3 +56,20 @@ sample estimates:
 + } else {
 +   cat("p > ..." ... [TRUNCATED] 
 p < 0.05: reject H0 - there is a significant correlation
+
+> # ---- 5. Robustness check: Pearson correlation (for comparison only) ----
+> # Pearson assumes normality, which was not met, so it is NOT the main t .... [TRUNCATED] 
+
+> print(pearson)
+
+	Pearson's product-moment correlation
+
+data:  tesla$Volume_M and tesla$Pct_Range
+t = 8.6882, df = 249, p-value = 4.986e-16
+alternative hypothesis: true correlation is not equal to 0
+95 percent confidence interval:
+ 0.3812655 0.5719764
+sample estimates:
+      cor 
+0.4823156 
+

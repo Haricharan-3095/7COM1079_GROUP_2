@@ -27,3 +27,9 @@ if (result$p.value < 0.05) {
 } else {
   cat("p >= 0.05: do not reject H0 - no significant correlation\n")
 }
+
+# ---- 5. Robustness check: Pearson correlation (for comparison only) ----
+# Pearson assumes normality, which was not met, so it is NOT the main test.
+# It is reported only to show the conclusion does not depend on the test choice.
+pearson <- cor.test(tesla$Volume_M, tesla$Pct_Range, method = "pearson")
+print(pearson)
