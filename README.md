@@ -13,4 +13,4 @@ Type: correlation between two measures.
 ## Team
 | Name | Student ID | GitHub ID | Main task |
 |------|-----------|-----------|-----------|
-| Pavan Alakunta | 25041823 | Pavan-on-projects | M2: Literature (1.1, 2.1, 2.2, References) |
+| Pavan Alakunta | 25041823 | Pavan-on-projects | M2: Literature (1.1, 2.1, 2.2, References)
