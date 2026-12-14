@@ -1,3 +1,10 @@
+16c1770 | Hari Charan Uggirala | 2026-12-14 | Replace visualisation code, add final plots, update research question order
+97c75d4 | Hari Charan Uggirala | 2026-12-14 | Merge teammates' changes,keep final analysis script and Hari Charan to team table
+3b395d9 | Hari Charan Uggirala | 2026-12-14 |  Final analysis script with Pearson check
+cdde28c | Hari Charan Uggirala | 2026-12-14 | Add data set, research question and hypothese sections; add Hari Charan to team table
+a89ff5e | Praneethreddy Vudem | 2026-12-14 | Update visualisation: dependent variable on y-axis, legends, normal curve histogram
+878fb55 | Pavan-on-projects | 2026-12-14 | Add Chen et al. and Barber et al. references, match template headings, tidy word counts
+b562bd8 | Praneethreddy Vudem | 2026-12-14 | Final git log for Appendix B
 932ea63 | Praneethreddy Vudem | 2026-12-14 | Add Praneethreddy Vudem to team table
 0159aca | Praneethreddy Vudem | 2026-12-14 | Final git log for Appendix B
 f0138fa | Praneethreddy Vudem | 2026-12-14 | Write group evaluation section
