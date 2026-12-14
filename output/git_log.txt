@@ -1,0 +1,16 @@
+0493092 | Sri Lakshmi Mandadapu | 2026-12-14 | Add analysis and conclusions sections 4.1-6.3
+ac6efd5 | Sri Lakshmi Mandadapu | 2026-12-14 | Add Pearson check and write analysis and conclusions
+c1c6062 | Sri Lakshmi Mandadapu | 2026-12-14 | Add Sri Lakshmi Mandadapu to team table
+df51db9 | Ravishankar Kurma | 2026-12-14 | Remove time series plot to match final report
+4e33814 | Ravishankar Kurma | 2026-12-14 | Add Ravishankar Kurma to team table
+7470889 | Ravishankar Kurma | 2026-12-14 | Add Ravishankar Kurma to team table
+f4630df | Ravishankar Kurma | 2026-12-14 | Write visualisation sections 3.1-3.3
+19b8f28 | Pavan-on-projects | 2026-12-14 | Write literature review sections 2.1 and 2.2 with references
+83171ab | Pavan-on-projects | 2026-12-14 | Write introduction section 1.1 problem statement
+e301202 | Pavan-on-projects | 2026-12-14 | Add Pavan Alakunta to team table
+e2f1281 | Hari Charan Uggirala | 2026-12-10 | ADD visualisation, analysis and conclusion sections to report (sample )
+e44a8b3 | Hari Charan Uggirala | 2026-12-10 | Add Shapiro-Wilk normality tests and Spearman correlation test
+26ca44a | Hari Charan Uggirala | 2026-12-10 | Add scatter plot and histograms for volume vs price range
+d68f425 | Hari Charan Uggirala | 2026-12-10 | Fix shifted header,remove redundant columns, add Pct_Range variable
+6ee018f | Hari Charan Uggirala | 2026-12-10 | Add original Tesla dataset
+b97a9ad | Hari Charan Uggirala | 2026-12-10 | Initial Project structure and README
