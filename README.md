@@ -14,3 +14,4 @@ Type: correlation between two measures.
 | Name | Student ID | GitHub ID | Main task |
 |------|-----------|-----------|-----------|
 | Pavan Alakunta | 25041823 | Pavan-on-projects | M2: Literature (1.1, 2.1, 2.2, References)
+| Ravishankar Kurma | 25031515 | Ravishankar7781 | Visualisation (3.1, 3.2, 3.3, Appendix A) |
