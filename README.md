@@ -13,4 +13,4 @@ Type: correlation between two measures.
 ## Team
 | Name | Student ID | GitHub ID | Main task |
 |------|-----------|-----------|-----------|
-|      |           |           |           |
+| Hari Charan Uggirala|25037285|Haricharan-3095|Data(1.2,1.3,1.4),Final assembly,Data Cleaning,Report           |
